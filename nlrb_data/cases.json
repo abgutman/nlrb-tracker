@@ -17123,7 +17123,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CA-399807",
   "latest_action": "Signed Charge Against Employer",
   "latest_action_date": "2026-11-23",
-  "captured_at": "2026-11-24T17:45:38-04:00"
+  "captured_at": "2026-11-24T17:45:38-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-RC-399820": {
   "case_number": "04-RC-399820",
@@ -17185,7 +17187,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CB-399908",
   "latest_action": "Signed Charge Against Union",
   "latest_action_date": "2026-11-24",
-  "captured_at": "2026-11-25T16:52:19-04:00"
+  "captured_at": "2026-11-25T16:52:19-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-CA-399884": {
   "case_number": "04-CA-399884",
@@ -17208,7 +17212,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CA-399884",
   "latest_action": "",
   "latest_action_date": "",
-  "captured_at": "2026-11-25T16:52:19-04:00"
+  "captured_at": "2026-11-25T16:52:19-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-CB-399872": {
   "case_number": "04-CB-399872",
@@ -17230,7 +17236,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CB-399872",
   "latest_action": "",
   "latest_action_date": "",
-  "captured_at": "2026-11-25T16:52:20-04:00"
+  "captured_at": "2026-11-25T16:52:20-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-CA-399973": {
   "case_number": "04-CA-399973",
@@ -17255,7 +17263,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CA-399973",
   "latest_action": "Signed Charge Against Employer",
   "latest_action_date": "2026-11-25",
-  "captured_at": "2026-11-25T16:52:20-04:00"
+  "captured_at": "2026-11-25T16:52:20-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-CA-399977": {
   "case_number": "04-CA-399977",
@@ -17281,7 +17291,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CA-399977",
   "latest_action": "",
   "latest_action_date": "",
-  "captured_at": "2026-11-26T16:43:54-04:00"
+  "captured_at": "2026-11-26T16:43:54-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-CA-400025": {
   "case_number": "04-CA-400025",
@@ -17304,7 +17316,9 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CA-400025",
   "latest_action": "Signed Charge Against Employer",
   "latest_action_date": "2026-11-25",
-  "captured_at": "2026-11-26T16:43:55-04:00"
+  "captured_at": "2026-11-26T16:43:55-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  },
  "04-CA-400075": {
   "case_number": "04-CA-400075",
@@ -17326,6 +17340,8 @@
   "nlrb_url": "https://www.nlrb.gov/case/04-CA-400075",
   "latest_action": "Signed Charge Against Employer",
   "latest_action_date": "2026-11-27",
-  "captured_at": "2026-11-28T15:22:16-04:00"
+  "captured_at": "2026-11-28T15:22:16-04:00",
+  "ulp_notified": true,
+  "ulp_notified_at": "2026-11-30T18:56:16-04:00"
  }
 }
