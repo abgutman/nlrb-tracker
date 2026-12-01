@@ -2723,3 +2723,12 @@
 [2026-11-30 18:56:15 ET]   · 04-CA-400025 | 2026-11-25 | WindRiver Environmental
 [2026-11-30 18:56:15 ET]   · 04-CA-400075 | 2026-11-27 | Enstructure Wilmington
 [2026-11-30 18:56:16 ET]   digest sent to 3 recipient(s); 8 ULP case(s) flagged ulp_notified
+[2026-11-30 20:41:50 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-11-30 20:41:54 ET]   DB ready: nlrb.db (1028 MB)
+[2026-11-30 20:41:54 ET]   source DB freshness (max filing.updated_at): 2026-11-30 16:05:26
+[2026-11-30 20:41:54 ET] === NLRB poll (since 2026-11-29; filings≥2026-11-22, decisions≥2026-11-15, live=True) ===
+[2026-11-30 20:41:54 ET]   filings: 0 new
+[2026-11-30 20:41:54 ET]   + DECISION: 04-RC-397333 | Certification of Representative | 2026-11-30 | Equipmentshare.com Inc.
+[2026-11-30 20:41:55 ET]   decisions: 1 new
+[2026-11-30 20:41:55 ET] === Poll done. 0 new filings, 1 new decisions. ===
+
