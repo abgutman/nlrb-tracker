@@ -2732,3 +2732,20 @@
 [2026-11-30 20:41:55 ET]   decisions: 1 new
 [2026-11-30 20:41:55 ET] === Poll done. 0 new filings, 1 new decisions. ===
 
+[2026-12-02 05:49:23 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-02 05:49:27 ET]   DB ready: nlrb.db (1029 MB)
+[2026-12-02 05:49:27 ET]   source DB freshness (max filing.updated_at): 2026-12-01 23:15:14
+[2026-12-02 05:49:27 ET] === NLRB poll (since 2026-11-30; filings≥2026-11-23, decisions≥2026-11-16, live=True) ===
+[2026-12-02 05:49:27 ET]   + FILING: 04-CA-400149 | CA | United States Postal Service
+[2026-12-02 05:49:27 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-02 05:49:28 ET]   + FILING: 04-CA-400193 | CA | United States Postal Service
+[2026-12-02 05:49:28 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-02 05:49:28 ET]   + FILING: 04-CB-400185 | CB | Pennsylvania Association of Staff Nurses and Allie
+[2026-12-02 05:49:28 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-02 05:49:28 ET]   + FILING: 04-CA-400315 | CA | Consortium Inc
+[2026-12-02 05:49:28 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-02 05:49:29 ET]   + FILING: 04-RC-400235 | RC | Culpeper Wood Preservers
+[2026-12-02 05:49:30 ET]   filings: 5 new
+[2026-12-02 05:49:30 ET]   decisions: 0 new
+[2026-12-02 05:49:30 ET] === Poll done. 5 new filings, 0 new decisions. ===
+
