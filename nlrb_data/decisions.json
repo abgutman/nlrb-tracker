@@ -1090,5 +1090,17 @@
   "document": "Certification of Representative",
   "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584415d3c",
   "captured_at": "2026-11-30T20:41:54-04:00"
+ },
+ "04-RC-396481::2026-12-01::a9a3": {
+  "case_number": "04-RC-396481",
+  "name": "U.S. Facilities, Inc.",
+  "kind": "Representation",
+  "case_code": "RC",
+  "decision_type": "Election Results Certified",
+  "date": "2026-12-01",
+  "actor": "NLRB - GC",
+  "document": "Certification of Results",
+  "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584418959",
+  "captured_at": "2026-12-03T10:11:20-04:00"
  }
 }

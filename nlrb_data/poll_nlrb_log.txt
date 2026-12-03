@@ -2749,3 +2749,22 @@
 [2026-12-02 05:49:30 ET]   decisions: 0 new
 [2026-12-02 05:49:30 ET] === Poll done. 5 new filings, 0 new decisions. ===
 
+[2026-12-03 10:11:12 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-03 10:11:16 ET]   DB ready: nlrb.db (1029 MB)
+[2026-12-03 10:11:16 ET]   source DB freshness (max filing.updated_at): 2026-12-03 04:29:22
+[2026-12-03 10:11:16 ET] === NLRB poll (since 2026-12-02; filings≥2026-11-25, decisions≥2026-11-18, live=True) ===
+[2026-12-03 10:11:16 ET]   + FILING: 04-CA-400416 | CA | Team Clean, Inc.
+[2026-12-03 10:11:16 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-03 10:11:17 ET]   + FILING: 04-CB-400349 | CB | International Union Operating Engineers (Stella Jo
+[2026-12-03 10:11:17 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-03 10:11:17 ET]   + FILING: 04-CB-400387 | CB | American Postal Workers Union (United States Posta
+[2026-12-03 10:11:17 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-03 10:11:17 ET]   + FILING: 04-CB-400397 | CB | District 1199C National Union of Hospital and Heal
+[2026-12-03 10:11:17 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-03 10:11:18 ET]   + FILING: 04-RC-400350 | RC | Starbucks Corporation
+[2026-12-03 10:11:19 ET]   + FILING: 04-RC-400384 | RC | PLC Employees LLC
+[2026-12-03 10:11:20 ET]   filings: 6 new
+[2026-12-03 10:11:20 ET]   + DECISION: 04-RC-396481 | Election Results Certified | 2026-12-01 | U.S. Facilities, Inc.
+[2026-12-03 10:11:21 ET]   decisions: 1 new
+[2026-12-03 10:11:21 ET] === Poll done. 6 new filings, 1 new decisions. ===
+
