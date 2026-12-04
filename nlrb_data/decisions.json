@@ -1102,5 +1102,17 @@
   "document": "Certification of Results",
   "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584418959",
   "captured_at": "2026-12-03T10:11:20-04:00"
+ },
+ "04-CA-382694::2026-12-01::1598": {
+  "case_number": "04-CA-382694",
+  "name": "ACX1 Studios",
+  "kind": "ULP",
+  "case_code": "CA",
+  "decision_type": "Board Decision",
+  "date": "2026-12-01",
+  "actor": "NLRB - Board",
+  "document": "Board Decision",
+  "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584410ea5",
+  "captured_at": "2026-12-04T16:07:07-04:00"
  }
 }

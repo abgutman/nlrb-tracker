@@ -2768,3 +2768,16 @@
 [2026-12-03 10:11:21 ET]   decisions: 1 new
 [2026-12-03 10:11:21 ET] === Poll done. 6 new filings, 1 new decisions. ===
 
+[2026-12-04 16:07:02 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-04 16:07:06 ET]   DB ready: nlrb.db (1029 MB)
+[2026-12-04 16:07:06 ET]   source DB freshness (max filing.updated_at): 2026-12-04 06:03:05
+[2026-12-04 16:07:06 ET] === NLRB poll (since 2026-12-03; filings≥2026-11-26, decisions≥2026-11-19, live=True) ===
+[2026-12-04 16:07:06 ET]   + FILING: 04-CA-400439 | CA | Scranton, LLC
+[2026-12-04 16:07:06 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-04 16:07:07 ET]   + FILING: 04-CA-400518 | CA | Comprehensive Logistics, Inc.
+[2026-12-04 16:07:07 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-04 16:07:07 ET]   filings: 2 new
+[2026-12-04 16:07:07 ET]   + DECISION: 04-CA-382694 | Board Decision | 2026-12-01 | ACX1 Studios
+[2026-12-04 16:07:08 ET]   decisions: 1 new
+[2026-12-04 16:07:08 ET] === Poll done. 2 new filings, 1 new decisions. ===
+

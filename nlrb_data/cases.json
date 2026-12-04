@@ -17583,5 +17583,53 @@
   "latest_action": "Signed RC Petition",
   "latest_action_date": "2026-12-02",
   "captured_at": "2026-12-03T10:11:19-04:00"
+ },
+ "04-CA-400439": {
+  "case_number": "04-CA-400439",
+  "name": "Scranton, LLC",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Scranton, LLC",
+  "union": "Service Employees International Union (SEIU) Healthcare Pennsylvania (HCPA)",
+  "city": "Scranton",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-02",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Furnish Information"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400439",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-02",
+  "captured_at": "2026-12-04T16:07:06-04:00"
+ },
+ "04-CA-400518": {
+  "case_number": "04-CA-400518",
+  "name": "Comprehensive Logistics, Inc.",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Comprehensive Logistics, Inc.",
+  "union": "Highway Truck Drivers and Helpers, Teamsters Local 107, a/w International Brotherhood of Teamsters",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-03",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Repudiation/Modification of Contract [Sec 8(d)/Unilateral Changes]",
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)",
+   "8(a)(3) Discipline",
+   "8(a)(3) Discharge (Including Layoff and Refusal to Hire (not salting))",
+   "8(a)(3) Changes in Terms and Conditions of Employment"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400518",
+  "latest_action": "",
+  "latest_action_date": "",
+  "captured_at": "2026-12-04T16:07:07-04:00"
  }
 }
