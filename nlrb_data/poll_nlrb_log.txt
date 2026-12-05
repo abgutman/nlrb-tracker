@@ -2781,3 +2781,18 @@
 [2026-12-04 16:07:08 ET]   decisions: 1 new
 [2026-12-04 16:07:08 ET] === Poll done. 2 new filings, 1 new decisions. ===
 
+[2026-12-05 15:41:49 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-05 15:41:53 ET]   DB ready: nlrb.db (1029 MB)
+[2026-12-05 15:41:53 ET]   source DB freshness (max filing.updated_at): 2026-12-05 14:09:07
+[2026-12-05 15:41:53 ET] === NLRB poll (since 2026-12-04; filings≥2026-11-27, decisions≥2026-11-20, live=True) ===
+[2026-12-05 15:41:53 ET]   + FILING: 04-RC-400569 | RC | Hand and Stone Lacey
+[2026-12-05 15:41:54 ET]   + FILING: 04-CA-400621 | CA | Southern Ocean Medical Center
+[2026-12-05 15:41:54 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-05 15:41:54 ET]   + FILING: 04-CA-400622 | CA | Abarta Coca-Cola
+[2026-12-05 15:41:54 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-05 15:41:54 ET]   + FILING: 04-CB-400536 | CB | APWU Local 89 (United States Postal Service)
+[2026-12-05 15:41:54 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-05 15:41:54 ET]   filings: 4 new
+[2026-12-05 15:41:55 ET]   decisions: 0 new
+[2026-12-05 15:41:55 ET] === Poll done. 4 new filings, 0 new decisions. ===
+

@@ -17631,5 +17631,92 @@
   "latest_action": "",
   "latest_action_date": "",
   "captured_at": "2026-12-04T16:07:07-04:00"
+ },
+ "04-RC-400569": {
+  "case_number": "04-RC-400569",
+  "name": "Hand and Stone Lacey",
+  "kind": "Representation",
+  "case_type": "RC",
+  "case_code": "RC",
+  "employer": "Hand and Stone Lacey",
+  "union": "United Food and Commercial Workers Union Local 152",
+  "city": "Lacey",
+  "state": "NJ",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-02",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [],
+  "nlrb_url": "https://www.nlrb.gov/case/04-RC-400569",
+  "latest_action": "Signed RC Petition",
+  "latest_action_date": "2026-12-02",
+  "captured_at": "2026-12-05T15:41:53-04:00"
+ },
+ "04-CA-400621": {
+  "case_number": "04-CA-400621",
+  "name": "Southern Ocean Medical Center",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Southern Ocean Medical Center",
+  "union": "Health Professionals & Allied Employees Union",
+  "city": "Manahawkin",
+  "state": "NJ",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-04",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Furnish Information"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400621",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-04",
+  "captured_at": "2026-12-05T15:41:54-04:00"
+ },
+ "04-CA-400622": {
+  "case_number": "04-CA-400622",
+  "name": "Abarta Coca-Cola",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Abarta Coca-Cola",
+  "union": "Teamster Local 773",
+  "city": "Bethlehem",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-04",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400622",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-04",
+  "captured_at": "2026-12-05T15:41:54-04:00"
+ },
+ "04-CB-400536": {
+  "case_number": "04-CB-400536",
+  "name": "APWU Local 89 (United States Postal Service)",
+  "kind": "ULP",
+  "case_type": "CB",
+  "case_code": "CB",
+  "employer": "United States Postal Service",
+  "union": "APWU Local 89",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-04",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(b)(3) Refusal to Bargain/Bad Faith or Surface Bargaining",
+   "8(b)(1)(A) Duty of Fair Representation, incl'g Superseniority, denial of access"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CB-400536",
+  "latest_action": "Signed Charge Against Union",
+  "latest_action_date": "2026-12-04",
+  "captured_at": "2026-12-05T15:41:54-04:00"
  }
 }
