@@ -2804,3 +2804,18 @@
 [2026-12-06 15:42:22 ET]   decisions: 0 new
 [2026-12-06 15:42:22 ET] === Poll done. 0 new filings, 0 new decisions. ===
 
+[2026-12-07 19:22:57 ET] === NLRB weekly ULP digest (13 pending, live=True) ===
+[2026-12-07 19:22:57 ET]   · 04-CA-400149 | 2026-11-30 | United States Postal Service
+[2026-12-07 19:22:57 ET]   · 04-CA-400193 | 2026-11-30 | United States Postal Service
+[2026-12-07 19:22:57 ET]   · 04-CB-400185 | 2026-11-30 | Temple University Hospital – Jeanes Campus
+[2026-12-07 19:22:57 ET]   · 04-CA-400315 | 2026-12-01 | Consortium, Inc.
+[2026-12-07 19:22:57 ET]   · 04-CA-400416 | 2026-12-02 | Team Clean, Inc.
+[2026-12-07 19:22:57 ET]   · 04-CA-400439 | 2026-12-02 | Scranton, LLC
+[2026-12-07 19:22:57 ET]   · 04-CB-400349 | 2026-12-02 | Stella Jones
+[2026-12-07 19:22:57 ET]   · 04-CB-400387 | 2026-12-02 | United States Postal Service
+[2026-12-07 19:22:57 ET]   · 04-CB-400397 | 2026-12-02 | Consortium, Inc.
+[2026-12-07 19:22:57 ET]   · 04-CA-400518 | 2026-12-03 | Comprehensive Logistics, Inc.
+[2026-12-07 19:22:57 ET]   · 04-CA-400621 | 2026-12-04 | Southern Ocean Medical Center
+[2026-12-07 19:22:57 ET]   · 04-CA-400622 | 2026-12-04 | Abarta Coca-Cola
+[2026-12-07 19:22:57 ET]   · 04-CB-400536 | 2026-12-04 | United States Postal Service
+[2026-12-07 19:22:58 ET]   digest sent to 3 recipient(s); 13 ULP case(s) flagged ulp_notified
