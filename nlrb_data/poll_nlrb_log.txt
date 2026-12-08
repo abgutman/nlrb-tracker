@@ -2828,3 +2828,15 @@
 [2026-12-07 20:59:43 ET]   decisions: 1 new
 [2026-12-07 20:59:43 ET] === Poll done. 0 new filings, 1 new decisions. ===
 
+[2026-12-08 18:50:46 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-08 18:50:50 ET]   DB ready: nlrb.db (1029 MB)
+[2026-12-08 18:50:50 ET]   source DB freshness (max filing.updated_at): 2026-12-08 16:13:50
+[2026-12-08 18:50:50 ET] === NLRB poll (since 2026-12-07; filings≥2026-11-30, decisions≥2026-11-23, live=True) ===
+[2026-12-08 18:50:51 ET]   + FILING: 04-CA-400702 | CA | Temple University Hospital/Temple University Healt
+[2026-12-08 18:50:51 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-08 18:50:51 ET]   + FILING: 04-CB-400723 | CB | IATSE Local 501 (Rock Force Labor)
+[2026-12-08 18:50:51 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-08 18:50:51 ET]   filings: 2 new
+[2026-12-08 18:50:51 ET]   decisions: 0 new
+[2026-12-08 18:50:51 ET] === Poll done. 2 new filings, 0 new decisions. ===
+

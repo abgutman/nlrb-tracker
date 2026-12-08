@@ -17744,5 +17744,51 @@
   "captured_at": "2026-12-05T15:41:54-04:00",
   "ulp_notified": true,
   "ulp_notified_at": "2026-12-07T19:22:58-04:00"
+ },
+ "04-CA-400702": {
+  "case_number": "04-CA-400702",
+  "name": "Temple University Hospital/Temple University Health System",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Temple University Hospital/ Temple University Health System",
+  "union": "Temple University Hospital Allied Health Professionsals/Pennsylvania Association of Staff Nurses and Allied Professionals",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-07",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Repudiation/Modification of Contract [Sec 8(d)/Unilateral Changes]",
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)",
+   "8(a)(3) Discharge (Including Layoff and Refusal to Hire (not salting))"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400702",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-07",
+  "captured_at": "2026-12-08T18:50:51-04:00"
+ },
+ "04-CB-400723": {
+  "case_number": "04-CB-400723",
+  "name": "IATSE Local 501 (Rock Force Labor)",
+  "kind": "ULP",
+  "case_type": "CB",
+  "case_code": "CB",
+  "employer": "Rock Force Labor",
+  "union": "IATSE Local 501",
+  "city": "Lititz",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-07",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(b)(1)(A) Duty of Fair Representation, incl'g Superseniority, denial of access"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CB-400723",
+  "latest_action": "Signed Charge Against Union",
+  "latest_action_date": "2026-12-07",
+  "captured_at": "2026-12-08T18:50:51-04:00"
  }
 }
