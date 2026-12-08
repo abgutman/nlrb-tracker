@@ -1114,5 +1114,17 @@
   "document": "Board Decision",
   "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584410ea5",
   "captured_at": "2026-12-04T16:07:07-04:00"
+ },
+ "04-RC-395591::2026-12-04::a9a3": {
+  "case_number": "04-RC-395591",
+  "name": "Logan Operator, LLC d/b/a Fountain View at Logan Square",
+  "kind": "Representation",
+  "case_code": "RC",
+  "decision_type": "Election Results Certified",
+  "date": "2026-12-04",
+  "actor": "NLRB - GC",
+  "document": "Certification of Results",
+  "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d45844217d0",
+  "captured_at": "2026-12-07T20:59:42-04:00"
  }
 }

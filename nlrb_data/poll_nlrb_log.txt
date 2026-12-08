@@ -2819,3 +2819,12 @@
 [2026-12-07 19:22:57 ET]   · 04-CA-400622 | 2026-12-04 | Abarta Coca-Cola
 [2026-12-07 19:22:57 ET]   · 04-CB-400536 | 2026-12-04 | United States Postal Service
 [2026-12-07 19:22:58 ET]   digest sent to 3 recipient(s); 13 ULP case(s) flagged ulp_notified
+[2026-12-07 20:59:34 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-07 20:59:42 ET]   DB ready: nlrb.db (1029 MB)
+[2026-12-07 20:59:42 ET]   source DB freshness (max filing.updated_at): 2026-12-07 16:04:32
+[2026-12-07 20:59:42 ET] === NLRB poll (since 2026-12-06; filings≥2026-11-29, decisions≥2026-11-22, live=True) ===
+[2026-12-07 20:59:42 ET]   filings: 0 new
+[2026-12-07 20:59:42 ET]   + DECISION: 04-RC-395591 | Election Results Certified | 2026-12-04 | Logan Operator, LLC d/b/a Fountain View 
+[2026-12-07 20:59:43 ET]   decisions: 1 new
+[2026-12-07 20:59:43 ET] === Poll done. 0 new filings, 1 new decisions. ===
+
