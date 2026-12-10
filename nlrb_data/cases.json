@@ -17790,5 +17790,97 @@
   "latest_action": "Signed Charge Against Union",
   "latest_action_date": "2026-12-07",
   "captured_at": "2026-12-08T18:50:51-04:00"
+ },
+ "04-CA-400754": {
+  "case_number": "04-CA-400754",
+  "name": "Stadium Casino RE, LLC d/b/a Live! Casino & Hotel Philadelphia",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Live Casino",
+  "union": null,
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-08",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(3) Discipline",
+   "8(a)(2) Assistance",
+   "8(a)(1) Coercive Rules"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400754",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-08",
+  "captured_at": "2026-12-09T21:59:24-04:00"
+ },
+ "04-CA-400824": {
+  "case_number": "04-CA-400824",
+  "name": "Delaware River Stevedores",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Delaware River Stevedores",
+  "union": "International Longshoremen's Association, Local Union No. 1291",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-08",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(3) Changes in Terms and Conditions of Employment"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400824",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-08",
+  "captured_at": "2026-12-09T21:59:24-04:00"
+ },
+ "04-CB-400767": {
+  "case_number": "04-CB-400767",
+  "name": "Seafarers Entertainment and Allied Trades Union (Live! Casino & Hotel Philadelphia)",
+  "kind": "ULP",
+  "case_type": "CB",
+  "case_code": "CB",
+  "employer": "Live Casino",
+  "union": "Seafarers International Union of North America (SIU), AFL-CIO",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-08",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(b)(2) Union Security Related Actions",
+   "8(b)(1)(A) Coercion, incl'g Statements and Violence",
+   "8(b)(1)(A) Duty of Fair Representation, incl'g Superseniority, denial of access"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CB-400767",
+  "latest_action": "Signed Charge Against Union",
+  "latest_action_date": "2026-12-08",
+  "captured_at": "2026-12-09T21:59:24-04:00"
+ },
+ "04-CA-400834": {
+  "case_number": "04-CA-400834",
+  "name": "Steve Williams",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Steve Williams",
+  "union": null,
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-09",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(1) Concerted Activities (Retaliation, Discharge, Discipline)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-400834",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-09",
+  "captured_at": "2026-12-09T21:59:24-04:00"
  }
 }
