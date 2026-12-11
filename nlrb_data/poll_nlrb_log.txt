@@ -2856,3 +2856,21 @@
 [2026-12-09 21:59:24 ET]   decisions: 0 new
 [2026-12-09 21:59:24 ET] === Poll done. 4 new filings, 0 new decisions. ===
 
+[2026-12-11 01:00:27 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-11 01:00:32 ET]   DB ready: nlrb.db (1030 MB)
+[2026-12-11 01:00:33 ET]   source DB freshness (max filing.updated_at): 2026-12-10 20:20:05
+[2026-12-11 01:00:33 ET] === NLRB poll (since 2026-12-09; filings≥2026-12-02, decisions≥2026-11-25, live=True) ===
+[2026-12-11 01:00:33 ET]   + FILING: 04-CA-400896 | CA | Temple University Hospital/Temple University Healt
+[2026-12-11 01:00:33 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-11 01:00:33 ET]   + FILING: 04-CA-400899 | CA | Jefferson Einstein Philadelphia
+[2026-12-11 01:00:33 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-11 01:00:34 ET]   + FILING: 04-CB-400936 | CB | American Postal Workers Union (APWU) Wilmington, D
+[2026-12-11 01:00:34 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-11 01:00:34 ET]   + FILING: 04-RD-400913 | RD | American Federation of Teachers
+[2026-12-11 01:00:35 ET]   + FILING: 04-CA-400979 | CA | Temple University Hospital - Jeanes Campus/Temple 
+[2026-12-11 01:00:35 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-11 01:00:35 ET]   filings: 5 new
+[2026-12-11 01:00:35 ET]   + DECISION: 04-RC-398249 | Certification of Representative | 2026-12-09 | Reilly Sweeping, LLC d/b/a SCA Sweeping 
+[2026-12-11 01:00:37 ET]   decisions: 1 new
+[2026-12-11 01:00:37 ET] === Poll done. 5 new filings, 1 new decisions. ===
+
