@@ -2874,3 +2874,25 @@
 [2026-12-11 01:00:37 ET]   decisions: 1 new
 [2026-12-11 01:00:37 ET] === Poll done. 5 new filings, 1 new decisions. ===
 
+[2026-12-12 00:50:42 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-12 00:50:46 ET]   DB ready: nlrb.db (1030 MB)
+[2026-12-12 00:50:46 ET]   source DB freshness (max filing.updated_at): 2026-12-11 23:03:36
+[2026-12-12 00:50:46 ET] === NLRB poll (since 2026-12-11; filings≥2026-12-04, decisions≥2026-11-27, live=True) ===
+[2026-12-12 00:50:47 ET]   + FILING: 04-CA-401045 | CA | The American Oncologic Hospital d/b/a Hospital of 
+[2026-12-12 00:50:47 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:47 ET]   + FILING: 04-CA-401060 | CA | Temple University Hospital - Jeanes Campus
+[2026-12-12 00:50:47 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:47 ET]   + FILING: 04-CA-401070 | CA | Tastykake Baking Company
+[2026-12-12 00:50:47 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:48 ET]   + FILING: 04-CA-401085 | CA | Temple Health - Chestnut Hill Hospital
+[2026-12-12 00:50:48 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:48 ET]   + FILING: 04-CA-401063 | CA | Institute for Cancer Research, Fox Chase Cancer Ce
+[2026-12-12 00:50:48 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:48 ET]   + FILING: 04-CA-401082 | CA | Temple Faculty Practice Plan
+[2026-12-12 00:50:48 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:49 ET]   + FILING: 04-CA-401141 | CA | Marcella Complete Care
+[2026-12-12 00:50:49 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-12 00:50:49 ET]   filings: 7 new
+[2026-12-12 00:50:49 ET]   decisions: 0 new
+[2026-12-12 00:50:49 ET] === Poll done. 7 new filings, 0 new decisions. ===
+
