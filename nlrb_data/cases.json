@@ -18153,5 +18153,27 @@
   "latest_action": "",
   "latest_action_date": "",
   "captured_at": "2026-12-12T00:50:49-04:00"
+ },
+ "04-CA-401145": {
+  "case_number": "04-CA-401145",
+  "name": "Bank of America",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Bank of America",
+  "union": null,
+  "city": "Newark",
+  "state": "DE",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-11",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(1) Concerted Activities (Retaliation, Discharge, Discipline)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401145",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-11",
+  "captured_at": "2026-12-12T23:35:54-04:00"
  }
 }
