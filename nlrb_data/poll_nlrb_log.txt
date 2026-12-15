@@ -2914,3 +2914,23 @@
 [2026-12-13 22:58:09 ET]   decisions: 0 new
 [2026-12-13 22:58:09 ET] === Poll done. 0 new filings, 0 new decisions. ===
 
+[2026-12-15 03:06:48 ET] === NLRB weekly ULP digest (18 pending, live=True) ===
+[2026-12-15 03:06:48 ET]   · 04-CA-400702 | 2026-12-07 | Temple University Hospital/ Temple University Heal
+[2026-12-15 03:06:48 ET]   · 04-CB-400723 | 2026-12-07 | Rock Force Labor
+[2026-12-15 03:06:48 ET]   · 04-CA-400754 | 2026-12-08 | Live Casino
+[2026-12-15 03:06:48 ET]   · 04-CA-400824 | 2026-12-08 | Delaware River Stevedores
+[2026-12-15 03:06:48 ET]   · 04-CB-400767 | 2026-12-08 | Live Casino
+[2026-12-15 03:06:48 ET]   · 04-CA-400834 | 2026-12-09 | Steve Williams
+[2026-12-15 03:06:48 ET]   · 04-CA-400896 | 2026-12-09 | Temple University Hospital/ Temple University Heal
+[2026-12-15 03:06:48 ET]   · 04-CA-400899 | 2026-12-09 | Albert Einstein Medical Center
+[2026-12-15 03:06:48 ET]   · 04-CB-400936 | 2026-12-09 | United States Postal Service
+[2026-12-15 03:06:48 ET]   · 04-CA-400979 | 2026-12-10 | Temple University Hospital
+[2026-12-15 03:06:48 ET]   · 04-CA-401045 | 2026-12-10 | American Oncologic Hospital d/b/a Hospital of the 
+[2026-12-15 03:06:48 ET]   · 04-CA-401060 | 2026-12-10 | Temple University Hospital - Jeanes Campus
+[2026-12-15 03:06:48 ET]   · 04-CA-401070 | 2026-12-10 | Tastykake Baking Company
+[2026-12-15 03:06:48 ET]   · 04-CA-401085 | 2026-12-10 | Temple Health - Chestnut Hill Hospital
+[2026-12-15 03:06:48 ET]   · 04-CA-401063 | 2026-12-11 | Institute for Cancer Research
+[2026-12-15 03:06:48 ET]   · 04-CA-401082 | 2026-12-11 | Temple University Hospital
+[2026-12-15 03:06:48 ET]   · 04-CA-401141 | 2026-12-11 | Marcella Complete Care
+[2026-12-15 03:06:48 ET]   · 04-CA-401145 | 2026-12-11 | Bank of America
+[2026-12-15 03:06:49 ET]   digest sent to 3 recipient(s); 18 ULP case(s) flagged ulp_notified
