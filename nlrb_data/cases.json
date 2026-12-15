@@ -18211,5 +18211,49 @@
   "captured_at": "2026-12-12T23:35:54-04:00",
   "ulp_notified": true,
   "ulp_notified_at": "2026-12-15T03:06:49-04:00"
+ },
+ "04-CA-401250": {
+  "case_number": "04-CA-401250",
+  "name": "Four Quarters Mechanical",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Four Quarters Mechanical",
+  "union": null,
+  "city": "Cinnaminson",
+  "state": "NJ",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-14",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(1) Concerted Activities (Retaliation, Discharge, Discipline)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401250",
+  "latest_action": "",
+  "latest_action_date": "",
+  "captured_at": "2026-12-15T05:11:03-04:00"
+ },
+ "04-CB-401184": {
+  "case_number": "04-CB-401184",
+  "name": "Teamsters Local Union 115 (Drexel University)",
+  "kind": "ULP",
+  "case_type": "CB",
+  "case_code": "CB",
+  "employer": "Drexel University",
+  "union": "Teamsters Local Union 115",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-14",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(b)(1)(A) Duty of Fair Representation, incl'g Superseniority, denial of access"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CB-401184",
+  "latest_action": "Signed Charge Against Union",
+  "latest_action_date": "2026-12-14",
+  "captured_at": "2026-12-15T05:11:04-04:00"
  }
 }

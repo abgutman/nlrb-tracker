@@ -2934,3 +2934,16 @@
 [2026-12-15 03:06:48 ET]   · 04-CA-401141 | 2026-12-11 | Marcella Complete Care
 [2026-12-15 03:06:48 ET]   · 04-CA-401145 | 2026-12-11 | Bank of America
 [2026-12-15 03:06:49 ET]   digest sent to 3 recipient(s); 18 ULP case(s) flagged ulp_notified
+[2026-12-15 05:11:00 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-15 05:11:03 ET]   DB ready: nlrb.db (1030 MB)
+[2026-12-15 05:11:03 ET]   source DB freshness (max filing.updated_at): 2026-12-14 21:32:05
+[2026-12-15 05:11:03 ET] === NLRB poll (since 2026-12-13; filings≥2026-12-06, decisions≥2026-11-29, live=True) ===
+[2026-12-15 05:11:03 ET]   + FILING: 04-CA-401250 | CA | Four Quarters Mechanical
+[2026-12-15 05:11:03 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-15 05:11:04 ET]   + FILING: 04-CB-401184 | CB | Teamsters Local Union 115 (Drexel University)
+[2026-12-15 05:11:04 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-15 05:11:04 ET]   filings: 2 new
+[2026-12-15 05:11:04 ET]   + DECISION: 04-RC-386651 | Regional Director Decision | 2026-12-14 | 3300 Henry Avenue Operating Company, LP,
+[2026-12-15 05:11:04 ET]   decisions: 1 new
+[2026-12-15 05:11:04 ET] === Poll done. 2 new filings, 1 new decisions. ===
+

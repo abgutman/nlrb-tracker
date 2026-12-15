@@ -1138,5 +1138,17 @@
   "document": "Certification of Representative",
   "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d458442857b",
   "captured_at": "2026-12-11T01:00:35-04:00"
+ },
+ "04-RC-386651::2026-12-14::d9fe": {
+  "case_number": "04-RC-386651",
+  "name": "3300 Henry Avenue Operating Company, LP, d/b/a Pediatric Specialty Care at Philadelphia",
+  "kind": "Representation",
+  "case_code": "RC",
+  "decision_type": "Regional Director Decision",
+  "date": "2026-12-14",
+  "actor": "NLRB - GC",
+  "document": "RD Supplemental Decisions",
+  "nlrb_url": "https://www.nlrb.gov/case/04-RC-386651",
+  "captured_at": "2026-12-15T05:11:04-04:00"
  }
 }
