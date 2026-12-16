@@ -2963,3 +2963,11 @@
 [2026-12-16 01:24:59 ET]   decisions: 0 new
 [2026-12-16 01:24:59 ET] === Poll done. 4 new filings, 0 new decisions. ===
 
+[2026-12-16 16:37:26 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-16 16:37:31 ET]   DB ready: nlrb.db (1031 MB)
+[2026-12-16 16:37:31 ET]   source DB freshness (max filing.updated_at): 2026-12-16 16:01:11
+[2026-12-16 16:37:31 ET] === NLRB poll (since 2026-12-16; filings≥2026-12-09, decisions≥2026-12-02, live=True) ===
+[2026-12-16 16:37:31 ET]   filings: 0 new
+[2026-12-16 16:37:31 ET]   decisions: 0 new
+[2026-12-16 16:37:31 ET] === Poll done. 0 new filings, 0 new decisions. ===
+
