@@ -18255,5 +18255,98 @@
   "latest_action": "Signed Charge Against Union",
   "latest_action_date": "2026-12-14",
   "captured_at": "2026-12-15T05:11:04-04:00"
+ },
+ "04-CA-401279": {
+  "case_number": "04-CA-401279",
+  "name": "The Philadelphia Inquirer",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "The Philadelphia Inquirer",
+  "union": "Teamsters Union Local No. 628",
+  "city": "Philadelphia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-14",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)",
+   "8(a)(5) Repudiation/Modification of Contract [Sec 8(d)/Unilateral Changes]",
+   "8(a)(5) Refusal to Furnish Information"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401279",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-14",
+  "captured_at": "2026-12-16T01:24:58-04:00"
+ },
+ "04-CA-401293": {
+  "case_number": "04-CA-401293",
+  "name": "Penn Medicine aka Lancaster General Hospital",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Penn Medicine aka Lancaster General Hospital",
+  "union": "Penn Medicine aka Lancaster General Hospital",
+  "city": "Lancaster",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-15",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(3) Changes in Terms and Conditions of Employment"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401293",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-15",
+  "captured_at": "2026-12-16T01:24:58-04:00"
+ },
+ "04-CA-401311": {
+  "case_number": "04-CA-401311",
+  "name": "PP&L Utility",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "PP&L Utility",
+  "union": null,
+  "city": "Allentown",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-15",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Recognize",
+   "8(a)(1) Concerted Activities (Retaliation, Discharge, Discipline)",
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)",
+   "8(a)(1) Coercive Rules"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401311",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-15",
+  "captured_at": "2026-12-16T01:24:59-04:00"
+ },
+ "04-CA-401365": {
+  "case_number": "04-CA-401365",
+  "name": "Calpine Mid-Atlantic Generation",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Calpine Mid-Atlantic Generation, LLC",
+  "union": "IBEW Local 1238",
+  "city": "Edgemoor",
+  "state": "DE",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-15",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Furnish Information"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401365",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-15",
+  "captured_at": "2026-12-16T01:24:59-04:00"
  }
 }

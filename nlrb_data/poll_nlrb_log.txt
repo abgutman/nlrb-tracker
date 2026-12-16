@@ -2947,3 +2947,19 @@
 [2026-12-15 05:11:04 ET]   decisions: 1 new
 [2026-12-15 05:11:04 ET] === Poll done. 2 new filings, 1 new decisions. ===
 
+[2026-12-16 01:24:53 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-16 01:24:58 ET]   DB ready: nlrb.db (1030 MB)
+[2026-12-16 01:24:58 ET]   source DB freshness (max filing.updated_at): 2026-12-16 01:05:18
+[2026-12-16 01:24:58 ET] === NLRB poll (since 2026-12-15; filings≥2026-12-08, decisions≥2026-12-01, live=True) ===
+[2026-12-16 01:24:58 ET]   + FILING: 04-CA-401279 | CA | The Philadelphia Inquirer
+[2026-12-16 01:24:58 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-16 01:24:58 ET]   + FILING: 04-CA-401293 | CA | Penn Medicine aka Lancaster General Hospital
+[2026-12-16 01:24:58 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-16 01:24:59 ET]   + FILING: 04-CA-401311 | CA | PP&L Utility
+[2026-12-16 01:24:59 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-16 01:24:59 ET]   + FILING: 04-CA-401365 | CA | Calpine Mid-Atlantic Generation
+[2026-12-16 01:24:59 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-16 01:24:59 ET]   filings: 4 new
+[2026-12-16 01:24:59 ET]   decisions: 0 new
+[2026-12-16 01:24:59 ET] === Poll done. 4 new filings, 0 new decisions. ===
+
