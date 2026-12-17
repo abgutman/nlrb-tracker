@@ -2971,3 +2971,15 @@
 [2026-12-16 16:37:31 ET]   decisions: 0 new
 [2026-12-16 16:37:31 ET] === Poll done. 0 new filings, 0 new decisions. ===
 
+[2026-12-17 13:27:37 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-17 13:27:41 ET]   DB ready: nlrb.db (1031 MB)
+[2026-12-17 13:27:41 ET]   source DB freshness (max filing.updated_at): 2026-12-17 11:44:17
+[2026-12-17 13:27:41 ET] === NLRB poll (since 2026-12-16; filings≥2026-12-09, decisions≥2026-12-02, live=True) ===
+[2026-12-17 13:27:41 ET]   + FILING: 04-CA-401478 | CA | Geisinger Community Medical Center
+[2026-12-17 13:27:41 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-17 13:27:41 ET]   + FILING: 04-CA-401482 | CA | Flagger Force
+[2026-12-17 13:27:41 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-17 13:27:41 ET]   filings: 2 new
+[2026-12-17 13:27:41 ET]   decisions: 0 new
+[2026-12-17 13:27:41 ET] === Poll done. 2 new filings, 0 new decisions. ===
+

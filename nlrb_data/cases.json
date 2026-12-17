@@ -18348,5 +18348,49 @@
   "latest_action": "Signed Charge Against Employer",
   "latest_action_date": "2026-12-15",
   "captured_at": "2026-12-16T01:24:59-04:00"
+ },
+ "04-CA-401478": {
+  "case_number": "04-CA-401478",
+  "name": "Geisinger Community Medical Center",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Geisinger Community Medical Center",
+  "union": "Pennsylvania Association of Staff Nurses & Allied Professionals",
+  "city": "Scranton",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-16",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(1) Weingarten"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401478",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-16",
+  "captured_at": "2026-12-17T13:27:41-04:00"
+ },
+ "04-CA-401482": {
+  "case_number": "04-CA-401482",
+  "name": "Flagger Force",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Flagger Force",
+  "union": null,
+  "city": "Hummelstown",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-16",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(1) Concerted Activities (Retaliation, Discharge, Discipline)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401482",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-16",
+  "captured_at": "2026-12-17T13:27:41-04:00"
  }
 }
