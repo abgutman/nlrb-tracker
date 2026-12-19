@@ -2993,3 +2993,13 @@
 [2026-12-18 13:08:53 ET]   decisions: 0 new
 [2026-12-18 13:08:53 ET] === Poll done. 1 new filings, 0 new decisions. ===
 
+[2026-12-19 12:17:34 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-19 12:17:42 ET]   DB ready: nlrb.db (1031 MB)
+[2026-12-19 12:17:42 ET]   source DB freshness (max filing.updated_at): 2026-12-19 14:37:10
+[2026-12-19 12:17:42 ET] === NLRB poll (since 2026-12-18; filings≥2026-12-11, decisions≥2026-12-04, live=True) ===
+[2026-12-19 12:17:42 ET]   + FILING: 04-RC-401638 | RC | Rising Sun Presents
+[2026-12-19 12:17:43 ET]   filings: 1 new
+[2026-12-19 12:17:43 ET]   + DECISION: 04-RC-398658 | Certification of Representative | 2026-12-18 | SES Americom, Inc.
+[2026-12-19 12:17:44 ET]   decisions: 1 new
+[2026-12-19 12:17:44 ET] === Poll done. 1 new filings, 1 new decisions. ===
+

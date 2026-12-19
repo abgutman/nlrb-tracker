@@ -18414,5 +18414,25 @@
   "latest_action": "Signed Charge Against Employer",
   "latest_action_date": "2026-12-17",
   "captured_at": "2026-12-18T13:08:53-04:00"
+ },
+ "04-RC-401638": {
+  "case_number": "04-RC-401638",
+  "name": "Rising Sun Presents",
+  "kind": "Representation",
+  "case_type": "RC",
+  "case_code": "RC",
+  "employer": "Rising Sun Presents",
+  "union": "IATSE Local 8, International Alliance of Theatrical Stage Employees and Moving Picture Machine Operators of the United States and Canada, AFL-CIO",
+  "city": "Ardmore",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-18",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [],
+  "nlrb_url": "https://www.nlrb.gov/case/04-RC-401638",
+  "latest_action": "Signed RC Petition",
+  "latest_action_date": "2026-12-18",
+  "captured_at": "2026-12-19T12:17:42-04:00"
  }
 }
