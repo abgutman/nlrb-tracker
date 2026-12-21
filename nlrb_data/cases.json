@@ -18452,5 +18452,27 @@
   "latest_action": "Signed RC Petition",
   "latest_action_date": "2026-12-18",
   "captured_at": "2026-12-19T12:17:42-04:00"
+ },
+ "04-CA-401747": {
+  "case_number": "04-CA-401747",
+  "name": "Southern Ocean Medical Center",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Hackensack/Meridian Southern Ocean Medical Center",
+  "union": "Health Professional and Allied Employees Union",
+  "city": "Manahawkin",
+  "state": "NJ",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-18",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Furnish Information"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401747",
+  "latest_action": "",
+  "latest_action_date": "",
+  "captured_at": "2026-12-21T16:37:57-04:00"
  }
 }
