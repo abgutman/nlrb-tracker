@@ -18474,5 +18474,50 @@
   "latest_action": "",
   "latest_action_date": "",
   "captured_at": "2026-12-21T16:37:57-04:00"
+ },
+ "04-CA-401749": {
+  "case_number": "04-CA-401749",
+  "name": "Rosemont Care and Rehabilitation Center",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "Rosemont Care and Rehabilitation Center",
+  "union": "SEIU-HCPA",
+  "city": "Bryn Mawr",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-21",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Repudiation/Modification of Contract [Sec 8(d)/Unilateral Changes]",
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401749",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-21",
+  "captured_at": "2026-12-22T14:32:21-04:00"
+ },
+ "04-CA-401809": {
+  "case_number": "04-CA-401809",
+  "name": "TD Bank NA",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "TD Bank NA",
+  "union": null,
+  "city": "King of Prussia",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-21",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(1) Coercive Rules"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-401809",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-21",
+  "captured_at": "2026-12-22T14:32:21-04:00"
  }
 }
