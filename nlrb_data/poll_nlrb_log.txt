@@ -3044,3 +3044,22 @@
 [2026-12-22 14:32:22 ET]   decisions: 0 new
 [2026-12-22 14:32:22 ET] === Poll done. 2 new filings, 0 new decisions. ===
 
+[2026-12-23 14:26:56 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-23 14:27:04 ET]   DB ready: nlrb.db (1031 MB)
+[2026-12-23 14:27:04 ET]   source DB freshness (max filing.updated_at): 2026-12-23 12:13:20
+[2026-12-23 14:27:04 ET] === NLRB poll (since 2026-12-22; filings≥2026-12-15, decisions≥2026-12-08, live=True) ===
+[2026-12-23 14:27:04 ET]   + FILING: 04-CA-401891 | CA | Four Seasons Produce
+[2026-12-23 14:27:04 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-23 14:27:04 ET]   + FILING: 04-CA-401878 | CA | Metro by T-Mobile and KJAG Buy & Trade LLC, as joi
+[2026-12-23 14:27:04 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-23 14:27:05 ET]   + FILING: 04-CA-401893 | CA | Maersk Logistics and Services USA Inc
+[2026-12-23 14:27:05 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-23 14:27:05 ET]   + FILING: 04-CB-401886 | CB | National Association of Letter Carriers
+[2026-12-23 14:27:05 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-23 14:27:05 ET]   + FILING: 04-CB-401932 | CB | PSD United 9624 (PA School for the Deaf)
+[2026-12-23 14:27:05 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-23 14:27:06 ET]   + FILING: 04-RC-401859 | RC | EMD Electronics
+[2026-12-23 14:27:07 ET]   filings: 6 new
+[2026-12-23 14:27:07 ET]   decisions: 0 new
+[2026-12-23 14:27:07 ET] === Poll done. 6 new filings, 0 new decisions. ===
+
