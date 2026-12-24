@@ -1162,5 +1162,29 @@
   "document": "Certification of Representative",
   "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d458443dff0",
   "captured_at": "2026-12-19T12:17:43-04:00"
+ },
+ "04-CA-324629::2026-12-22::1598": {
+  "case_number": "04-CA-324629",
+  "name": "New Vitae, Inc. d/b/a New Vitae Wellness and Recovery",
+  "kind": "ULP",
+  "case_code": "CA",
+  "decision_type": "Board Decision",
+  "date": "2026-12-22",
+  "actor": "NLRB - Board",
+  "document": "Board Decision",
+  "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d458443b35a",
+  "captured_at": "2026-12-24T14:06:08-04:00"
+ },
+ "04-RM-397406::2026-12-22::a9a3": {
+  "case_number": "04-RM-397406",
+  "name": "Healthcare Service Group, Inc.",
+  "kind": "Representation",
+  "case_code": "RM",
+  "decision_type": "Election Results Certified",
+  "date": "2026-12-22",
+  "actor": "NLRB - GC",
+  "document": "Certification of Results",
+  "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584447fe9",
+  "captured_at": "2026-12-24T14:06:09-04:00"
  }
 }

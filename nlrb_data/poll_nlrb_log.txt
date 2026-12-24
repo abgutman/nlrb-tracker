@@ -3063,3 +3063,17 @@
 [2026-12-23 14:27:07 ET]   decisions: 0 new
 [2026-12-23 14:27:07 ET] === Poll done. 6 new filings, 0 new decisions. ===
 
+[2026-12-24 14:05:59 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-24 14:06:07 ET]   DB ready: nlrb.db (1032 MB)
+[2026-12-24 14:06:07 ET]   source DB freshness (max filing.updated_at): 2026-12-24 12:06:30
+[2026-12-24 14:06:07 ET] === NLRB poll (since 2026-12-23; filings≥2026-12-16, decisions≥2026-12-09, live=True) ===
+[2026-12-24 14:06:08 ET]   + FILING: 04-CA-401979 | CA | DWK Life Science, LLC
+[2026-12-24 14:06:08 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-24 14:06:08 ET]   + FILING: 04-CA-401984 | CA | United States Postal Service
+[2026-12-24 14:06:08 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-24 14:06:08 ET]   filings: 2 new
+[2026-12-24 14:06:08 ET]   + DECISION: 04-CA-324629 | Board Decision | 2026-12-22 | New Vitae, Inc. d/b/a New Vitae Wellness
+[2026-12-24 14:06:09 ET]   + DECISION: 04-RM-397406 | Election Results Certified | 2026-12-22 | Healthcare Service Group, Inc.
+[2026-12-24 14:06:10 ET]   decisions: 2 new
+[2026-12-24 14:06:10 ET] === Poll done. 2 new filings, 2 new decisions. ===
+
