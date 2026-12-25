@@ -1186,5 +1186,17 @@
   "document": "Certification of Results",
   "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584447fe9",
   "captured_at": "2026-12-24T14:06:09-04:00"
+ },
+ "04-CA-376588::2026-12-23::1598": {
+  "case_number": "04-CA-376588",
+  "name": "Preferred Care at Cumberland",
+  "kind": "ULP",
+  "case_code": "CA",
+  "decision_type": "Board Decision",
+  "date": "2026-12-23",
+  "actor": "NLRB - Board",
+  "document": "Board Decision",
+  "nlrb_url": "https://apps.nlrb.gov/link/document.aspx/09031d4584449bdf",
+  "captured_at": "2026-12-25T14:07:27-04:00"
  }
 }

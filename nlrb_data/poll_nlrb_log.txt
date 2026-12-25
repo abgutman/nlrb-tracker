@@ -3077,3 +3077,12 @@
 [2026-12-24 14:06:10 ET]   decisions: 2 new
 [2026-12-24 14:06:10 ET] === Poll done. 2 new filings, 2 new decisions. ===
 
+[2026-12-25 14:07:22 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-25 14:07:27 ET]   DB ready: nlrb.db (1032 MB)
+[2026-12-25 14:07:27 ET]   source DB freshness (max filing.updated_at): 2026-12-25 12:12:22
+[2026-12-25 14:07:27 ET] === NLRB poll (since 2026-12-24; filings≥2026-12-17, decisions≥2026-12-10, live=True) ===
+[2026-12-25 14:07:27 ET]   filings: 0 new
+[2026-12-25 14:07:27 ET]   + DECISION: 04-CA-376588 | Board Decision | 2026-12-23 | Preferred Care at Cumberland
+[2026-12-25 14:07:29 ET]   decisions: 1 new
+[2026-12-25 14:07:29 ET] === Poll done. 0 new filings, 1 new decisions. ===
+
