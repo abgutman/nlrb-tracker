@@ -3114,3 +3114,11 @@
 [2026-12-28 16:22:55 ET]   · 04-CB-401932 | 2026-12-22 | PA School for the Deaf
 [2026-12-28 16:22:55 ET]   · 04-CA-401984 | 2026-12-23 | United States Postal Service
 [2026-12-28 16:22:56 ET]   digest sent to 3 recipient(s); 10 ULP case(s) flagged ulp_notified
+[2026-12-28 17:50:17 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-28 17:50:22 ET]   DB ready: nlrb.db (1032 MB)
+[2026-12-28 17:50:22 ET]   source DB freshness (max filing.updated_at): 2026-12-28 13:45:04
+[2026-12-28 17:50:22 ET] === NLRB poll (since 2026-12-27; filings≥2026-12-20, decisions≥2026-12-13, live=True) ===
+[2026-12-28 17:50:23 ET]   filings: 0 new
+[2026-12-28 17:50:23 ET]   decisions: 0 new
+[2026-12-28 17:50:23 ET] === Poll done. 0 new filings, 0 new decisions. ===
+
