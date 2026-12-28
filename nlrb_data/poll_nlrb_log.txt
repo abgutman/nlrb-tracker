@@ -3102,3 +3102,15 @@
 [2026-12-27 13:38:51 ET]   decisions: 0 new
 [2026-12-27 13:38:51 ET] === Poll done. 0 new filings, 0 new decisions. ===
 
+[2026-12-28 16:22:55 ET] === NLRB weekly ULP digest (10 pending, live=True) ===
+[2026-12-28 16:22:55 ET]   · 04-CA-401747 | 2026-12-18 | Hackensack/Meridian Southern Ocean Medical Center
+[2026-12-28 16:22:55 ET]   · 04-CA-401749 | 2026-12-21 | Rosemont Care and Rehabilitation Center
+[2026-12-28 16:22:55 ET]   · 04-CA-401809 | 2026-12-21 | TD Bank NA
+[2026-12-28 16:22:55 ET]   · 04-CA-401891 | 2026-12-21 | Four Seasons Produce
+[2026-12-28 16:22:55 ET]   · 04-CA-401878 | 2026-12-22 | Metro by T-Mobile and KJAG Buy & Trade LLC, as joi
+[2026-12-28 16:22:55 ET]   · 04-CA-401893 | 2026-12-22 | Maersk Logistics and Services USA INC
+[2026-12-28 16:22:55 ET]   · 04-CA-401979 | 2026-12-22 | DWK Life Sciences
+[2026-12-28 16:22:55 ET]   · 04-CB-401886 | 2026-12-22 | United States Postal Service
+[2026-12-28 16:22:55 ET]   · 04-CB-401932 | 2026-12-22 | PA School for the Deaf
+[2026-12-28 16:22:55 ET]   · 04-CA-401984 | 2026-12-23 | United States Postal Service
+[2026-12-28 16:22:56 ET]   digest sent to 3 recipient(s); 10 ULP case(s) flagged ulp_notified
