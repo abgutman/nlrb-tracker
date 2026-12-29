@@ -3122,3 +3122,38 @@
 [2026-12-28 17:50:23 ET]   decisions: 0 new
 [2026-12-28 17:50:23 ET] === Poll done. 0 new filings, 0 new decisions. ===
 
+[2026-12-29 15:25:58 ET]   downloading nightly DB from https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip
+[2026-12-29 15:26:07 ET]   DB ready: nlrb.db (1032 MB)
+[2026-12-29 15:26:07 ET]   source DB freshness (max filing.updated_at): 2026-12-29 13:12:10
+[2026-12-29 15:26:07 ET] === NLRB poll (since 2026-12-28; filings≥2026-12-21, decisions≥2026-12-14, live=True) ===
+[2026-12-29 15:26:07 ET]   + FILING: 04-CA-402054 | CA | Lehigh Valley Health Network-Pocono
+[2026-12-29 15:26:07 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:08 ET]   + FILING: 04-CA-402055 | CA | Lehigh Valley Health Network-Pocono
+[2026-12-29 15:26:08 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:08 ET]   + FILING: 04-CA-402057 | CA | Lehigh Valley Health Network-Pocono
+[2026-12-29 15:26:08 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:09 ET]   + FILING: 04-CA-402058 | CA | Lehigh Valley Health Network-Pocono
+[2026-12-29 15:26:09 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:09 ET]   + FILING: 04-CA-402059 | CA | Lehigh Valley Health Network-Pocono
+[2026-12-29 15:26:09 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:09 ET]   + FILING: 04-CA-402060 | CA | Lehigh Valley Health Network-Pocono
+[2026-12-29 15:26:09 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:10 ET]   + FILING: 04-CA-402064 | CA | COEO Therapy
+[2026-12-29 15:26:10 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:10 ET]   + FILING: 04-CA-402074 | CA | Liberty Coca Cola
+[2026-12-29 15:26:10 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:11 ET]   + FILING: 04-CA-402124 | CA | Safeway Store #4030.
+[2026-12-29 15:26:11 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:11 ET]   + FILING: 04-CA-402155 | CA | Maple City Beverage LLC
+[2026-12-29 15:26:11 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:11 ET]   + FILING: 04-CB-402068 | CB | United Food and Commercial Workers (UFCW) Local 27
+[2026-12-29 15:26:11 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:12 ET]   + FILING: 04-CB-402071 | CB | Teamsters Local 776 (United Parcel Service)
+[2026-12-29 15:26:12 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:12 ET]   + FILING: 04-CB-402156 | CB | APWU Local 89
+[2026-12-29 15:26:12 ET]     (ULP held for weekly digest — no immediate email)
+[2026-12-29 15:26:12 ET]   filings: 13 new
+[2026-12-29 15:26:12 ET]   + DECISION: 04-RC-399121 | Certification of Representative | 2026-12-28 | H&S Manahawkin, LLC
+[2026-12-29 15:26:14 ET]   decisions: 1 new
+[2026-12-29 15:26:14 ET] === Poll done. 13 new filings, 1 new decisions. ===
+
