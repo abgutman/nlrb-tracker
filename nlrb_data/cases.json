@@ -19007,5 +19007,28 @@
   "latest_action": "",
   "latest_action_date": "",
   "captured_at": "2026-12-29T15:26:12-04:00"
+ },
+ "04-CA-402203": {
+  "case_number": "04-CA-402203",
+  "name": "PPL Electric Utilities",
+  "kind": "ULP",
+  "case_type": "CA",
+  "case_code": "CA",
+  "employer": "PPL Electric Utilities",
+  "union": "International Brotherhood of Electrical Workers Local Union 1600",
+  "city": "Allentown",
+  "state": "PA",
+  "region_assigned": "Region 04, Philadelphia, Pennsylvania",
+  "date_filed": "2026-12-29",
+  "status": "Open",
+  "date_closed": null,
+  "allegations": [
+   "8(a)(5) Refusal to Furnish Information",
+   "8(a)(5) Refusal to Bargain/Bad Faith Bargaining (incl'g surface bargaining/direct dealing)"
+  ],
+  "nlrb_url": "https://www.nlrb.gov/case/04-CA-402203",
+  "latest_action": "Signed Charge Against Employer",
+  "latest_action_date": "2026-12-29",
+  "captured_at": "2026-12-30T14:53:25-04:00"
  }
 }
